@@ -1,11 +1,11 @@
-# ![logo](src/main/resources/META-INF/pluginIcon.svg) VividBatis
+# ![logo](src/main/resources/META-INF/pluginIcon.svg) MyBatisSQLPreviewer
 
-![Build](https://github.com/only52607/VividBatis/workflows/Build/badge.svg)
-[![Version](https://img.shields.io/jetbrains/plugin/v/28245-vividbatis.svg)](https://plugins.jetbrains.com/plugin/28245-vividbatis)
-[![Downloads](https://img.shields.io/jetbrains/plugin/d/28245-vividbatis.svg)](https://plugins.jetbrains.com/plugin/28245-vividbatis)
+![Build](https://github.com/only52607/MyBatisSQLPreviewer/workflows/Build/badge.svg)
+[![Version](https://img.shields.io/jetbrains/plugin/v/28245-mybatissqlpreviewer.svg)](https://plugins.jetbrains.com/plugin/28245-mybatissqlpreviewer)
+[![Downloads](https://img.shields.io/jetbrains/plugin/d/28245-mybatissqlpreviewer.svg)](https://plugins.jetbrains.com/plugin/28245-mybatissqlpreviewer)
 
 <!-- Plugin description -->
-VividBatis: SQL预览与OGNL高亮。
+MyBatisSQLPreviewer: SQL预览与OGNL高亮。
 此插件协助处理MyBatis动态SQL和OGNL表达式。
 
 主要功能：
@@ -20,7 +20,7 @@ VividBatis: SQL预览与OGNL高亮。
 
 - 使用IDE内置插件系统：
   
-  <kbd>Settings/Preferences</kbd> > <kbd>Plugins</kbd> > <kbd>Marketplace</kbd> > <kbd>搜索 "VividBatis"</kbd> >
+  <kbd>Settings/Preferences</kbd> > <kbd>Plugins</kbd> > <kbd>Marketplace</kbd> > <kbd>搜索 "MyBatisSQLPreviewer"</kbd> >
   <kbd>安装</kbd>
   
 - 使用JetBrains Marketplace：
@@ -32,7 +32,7 @@ VividBatis: SQL预览与OGNL高亮。
 
 - 手动安装：
 
-  下载[最新版本](https://github.com/only52607/VividBatis/releases/latest)并手动安装，方法是：
+  下载[最新版本](https://github.com/only52607/MyBatisSQLPreviewer/releases/latest)并手动安装，方法是：
   <kbd>Settings/Preferences</kbd> > <kbd>Plugins</kbd> > <kbd>⚙️</kbd> > <kbd>从磁盘安装插件...</kbd>
 
 ## 许可证

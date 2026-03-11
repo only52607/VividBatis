@@ -48,7 +48,7 @@
     <select id="findActiveBlogWithTitleLike" resultType="Blog">
         SELECT * FROM blog WHERE state = 'ACTIVE'
         <if test="title != null">
-            AND title LIKE #{title}
+            AND title LIKE #{a.title}
         </if>
     </select>
 
@@ -106,6 +106,7 @@
     <!-- Dynamic SQL: <foreach> for IN clause -->
     <select id="selectBlogIn" resultType="Blog">
         SELECT * FROM blog WHERE id IN
+        <!-- HH -->
         <foreach item="item" collection="list" open="(" separator="," close=")">
             #{item}
         </foreach>
@@ -129,6 +130,7 @@
     <!-- CDATA and HTML entities test -->
     <select id="selectWithCdataAndHtmlEntities" resultType="Blog">
         SELECT * FROM blog WHERE content LIKE '%
+        <![CDATA[ & ]]> key &gt; 10
         <if test="criteria != null and criteria.key != null">
             <![CDATA[ & ]]> <if test="criteria.key &gt; 10"> key &gt; 10 </if>
         </if>

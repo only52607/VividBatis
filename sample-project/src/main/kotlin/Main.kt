@@ -1,4 +1,4 @@
-package com.github.only52607.vividbatis
+package com.github.only52607.mybatissqlpreviewer
 
 //TIP To <b>Run</b> code, press <shortcut actionId="Run"/> or
 // click the <icon src="AllIcons.Actions.Execute"/> icon in the gutter.

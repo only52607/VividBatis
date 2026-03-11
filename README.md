@@ -1,13 +1,13 @@
-# ![logo](src/main/resources/META-INF/pluginIcon.svg) VividBatis
+# ![logo](src/main/resources/META-INF/pluginIcon.svg) MyBatisSQLPreviewer
 
 [简体中文](README_zh-CN.md)
 
-![Build](https://github.com/only52607/VividBatis/workflows/Build/badge.svg)
-[![Version](https://img.shields.io/jetbrains/plugin/v/28245-vividbatis.svg)](https://plugins.jetbrains.com/plugin/28245-vividbatis)
-[![Downloads](https://img.shields.io/jetbrains/plugin/d/28245-vividbatis.svg)](https://plugins.jetbrains.com/plugin/28245-vividbatis)
+![Build](https://github.com/only52607/MyBatisSQLPreviewer/workflows/Build/badge.svg)
+[![Version](https://img.shields.io/jetbrains/plugin/v/28245-mybatissqlpreviewer.svg)](https://plugins.jetbrains.com/plugin/28245-mybatissqlpreviewer)
+[![Downloads](https://img.shields.io/jetbrains/plugin/d/28245-mybatissqlpreviewer.svg)](https://plugins.jetbrains.com/plugin/28245-mybatissqlpreviewer)
 
 <!-- Plugin description -->
-VividBatis: SQL preview and OGNL highlighting.
+MyBatisSQLPreviewer: SQL preview and OGNL highlighting.
 This plugin assists with MyBatis dynamic SQL and OGNL expressions.
 
 Key features:
@@ -22,7 +22,7 @@ Key features:
 
 - Using the IDE built-in plugin system:
   
-  <kbd>Settings/Preferences</kbd> > <kbd>Plugins</kbd> > <kbd>Marketplace</kbd> > <kbd>Search for "VividBatis"</kbd> >
+  <kbd>Settings/Preferences</kbd> > <kbd>Plugins</kbd> > <kbd>Marketplace</kbd> > <kbd>Search for "MyBatisSQLPreviewer"</kbd> >
   <kbd>Install</kbd>
   
 - Using JetBrains Marketplace:
@@ -34,7 +34,7 @@ Key features:
 
 - Manually:
 
-  Download the [latest release](https://github.com/only52607/VividBatis/releases/latest) and install it manually using
+  Download the [latest release](https://github.com/only52607/MyBatisSQLPreviewer/releases/latest) and install it manually using
   <kbd>Settings/Preferences</kbd> > <kbd>Plugins</kbd> > <kbd>⚙️</kbd> > <kbd>Install plugin from disk...</kbd>
 
 ## License

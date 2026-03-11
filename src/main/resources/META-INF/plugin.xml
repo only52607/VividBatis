@@ -1,7 +1,7 @@
 <!-- Plugin Configuration File. Read more: https://plugins.jetbrains.com/docs/intellij/plugin-configuration-file.html -->
 <idea-plugin>
     <id>com.github.only52607.vividbatis</id>
-    <name>VividBatis</name>
+    <name>MyBatisSQLPreviewer</name>
     <vendor>only52607</vendor>
 
     <depends>com.intellij.modules.platform</depends>
@@ -14,30 +14,30 @@
 
     <extensions defaultExtensionNs="com.intellij">
         <!-- Tool Window -->
-        <toolWindow factoryClass="com.github.only52607.vividbatis.mybatis.toolwindow.SqlPreviewWindow$Factory"
-                    id="VividBatis"
+        <toolWindow factoryClass="com.github.only52607.mybatissqlpreviewer.mybatis.toolwindow.SqlPreviewWindow$Factory"
+                    id="MyBatisSQLPreviewer"
                     anchor="right"
                     canCloseContents="false"
                     icon="AllIcons.Actions.Preview"/>
         
         <!-- Line Marker Provider -->
         <codeInsight.lineMarkerProvider language="XML" 
-                                        implementationClass="com.github.only52607.vividbatis.mybatis.linemarker.MybatisStatementLineMarkerProvider"/>
+                                        implementationClass="com.github.only52607.mybatissqlpreviewer.mybatis.linemarker.MybatisStatementLineMarkerProvider"/>
         
         <!-- OGNL Language Support -->
         <fileType name="OGNL" 
-                  implementationClass="com.github.only52607.vividbatis.language.OgnlFileType" 
+                  implementationClass="com.github.only52607.mybatissqlpreviewer.language.OgnlFileType" 
                   fieldName="INSTANCE" 
                   language="OGNL" 
                   extensions="ognl"/>
         
         <lang.parserDefinition language="OGNL" 
-                               implementationClass="com.github.only52607.vividbatis.language.OgnlParserDefinition"/>
+                               implementationClass="com.github.only52607.mybatissqlpreviewer.language.OgnlParserDefinition"/>
         
         <lang.syntaxHighlighterFactory language="OGNL" 
-                                       implementationClass="com.github.only52607.vividbatis.language.OgnlSyntaxHighlighterFactory"/>
+                                       implementationClass="com.github.only52607.mybatissqlpreviewer.language.OgnlSyntaxHighlighterFactory"/>
         
         <!-- OGNL Language Injection -->
-        <multiHostInjector implementation="com.github.only52607.vividbatis.language.injection.MybatisOgnlInjector"/>
+        <multiHostInjector implementation="com.github.only52607.mybatissqlpreviewer.language.injection.MybatisOgnlInjector"/>
     </extensions>
 </idea-plugin>
